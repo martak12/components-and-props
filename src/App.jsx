@@ -1,14 +1,14 @@
 import React from "react";
-import ProductCard from "./ProductCard";
+import TaskCard from "./TaskCard";
 import "./App.css";
 const App = () => {
   return (
     <div>
-      <h1>product card</h1>
-      <ProductCard title={"cars"} price={13900} isAvailable={true} />
+      <h1>Task card</h1>
+      <TaskCard title={"pray"} duedate={2} isDone={true} />
 
-      <ProductCard title={"laptops"} price={230000} isAvailable={false} />
-      <ProductCard title={"books"} price={504} isAvailable={true} />
+      <TaskCard title={"go to class"} duedate={230000} isDone={false} />
+      <TaskCard title={"reading books"} duedate={504} isDone={true} />
     </div>
   );
 };
